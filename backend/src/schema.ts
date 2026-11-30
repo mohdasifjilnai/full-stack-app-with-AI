@@ -1,7 +1,8 @@
 import {z} from "zod";
 
 export const ResultSchema = z.object({
-    summary:z.string().min(1).max(1000)
+    summary:z.string().min(1).max(1000),
+    confidence:z.number().min(0).max(100),
 })
 
 
