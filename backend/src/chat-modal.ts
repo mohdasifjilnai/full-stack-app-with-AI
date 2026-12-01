@@ -54,6 +54,7 @@ export function createChatModal():{provider:AIProvider,model:any} {
             model: new ChatGroq({
                 ...commonConfig,
                 model: groqModel,
+                apiKey: groqKey,
             }),
         };
     }
